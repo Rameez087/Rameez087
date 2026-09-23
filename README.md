@@ -18,7 +18,7 @@ Alongside my day job, I'm building toward **AI engineering**. I'm writing a full
 
 #### Tools I work with
 
-Azure Synapse Analytics · Azure Fabric · Power BI / DAX · SAP ACDOCA/GL · Python · Ruby on Rails · Next.js · n8n · Langfuse / Ragas / LangSmith
+Azure Synapse Analytics · Microsoft Fabric · Power BI / DAX · SAP ACDOCA/GL · Python · Ruby on Rails · Next.js · n8n · Langfuse / Ragas / LangSmith
 
 ---
 
