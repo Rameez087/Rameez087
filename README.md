@@ -26,5 +26,6 @@ Azure Synapse Analytics · Microsoft Fabric · Power BI / DAX · SAP S/4HANA (FI
 
 ---
 
+📄 [Resume (PDF)](Rameez_Manzoor_Resume.pdf)
 🔗 Connect: [LinkedIn](https://www.linkedin.com/in/rameez--/)
 📫 Reach me at: rameezahmad087@gmail.com
